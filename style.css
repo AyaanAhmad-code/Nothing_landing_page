@@ -159,7 +159,7 @@ html,body{
     position: absolute;
 }
 
-.l1{
+.line1{
     height: 2px;
     position: absolute;
     top: 2.8vw;
@@ -169,7 +169,7 @@ html,body{
     background-color: #FFFFFF;
 }
 
-.l2{
+.line2{
     height: 2px;
     position: absolute;
     top: 4vw;
@@ -178,7 +178,7 @@ html,body{
     left: 27.85vw;
     background-color: #FFFFFF;
 }
-.l3{
+.line3{
     height: 2px;
     position: absolute;
     width: 8vw;
@@ -187,7 +187,7 @@ html,body{
     left: 42.7vw;
     background-color: #FFFFFF;
 }
-.l4{
+.line4{
     height: 2px;
     position: absolute;
     top: 4vw;
@@ -197,7 +197,7 @@ html,body{
     background-color: #FFFFFF;
 }
 
-.l5{
+.line5{
     height: 2px;
     position: absolute;
     width: 15vw;
@@ -207,7 +207,7 @@ html,body{
     background-color: #FFFFFF;
 }
 
-.l6{
+.line6{
     height: 2px;
     position: absolute;
     top: 13.7vw;
@@ -216,7 +216,7 @@ html,body{
     background-color: #FFFFFF;
 }
 
-.l7{
+.line7{
     height: 2px;
     position: absolute;
     width: 3.9vw;
@@ -226,7 +226,7 @@ html,body{
     background-color: #FFFFFF;
 }
 
-.l8{
+.line8{
     height: 2px;
     position: absolute;
     top: 16.6vw;
@@ -235,7 +235,7 @@ html,body{
     background-color: #FFFFFF;
 }
 
-.l9{
+.line9{
     height: 2px;
     position: absolute;
     width: 5vw;
@@ -244,7 +244,7 @@ html,body{
     left: 74.9vw;
     background-color: #FFFFFF;
 }
-.l10{
+.line10{
     height: 2px;
     position: absolute;
     top: 12.3vw;
@@ -253,7 +253,7 @@ html,body{
     background-color: #FFFFFF;
 }
 
-.l11{
+.line11{
     height: 2px;
     position: absolute;
     top: 35.5vw;
@@ -261,7 +261,7 @@ html,body{
     left: 0vw;
     background-color: #FFFFFF;
 }
-.l12{
+.line12{
     height: 2px;
     position: absolute;
     width: 5vw;
@@ -271,7 +271,7 @@ html,body{
     background-color: #FFFFFF;
 }
 
-.l13{
+.line13{
     height: 2px;
     position: absolute;
     top: 32.66vw;
